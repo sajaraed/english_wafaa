@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -221,10 +220,10 @@ export default function Home() {
   );
 
   return (
-    <main className="min-h-screen overflow-hidden bg-[#faf9f6] text-[#202b40]">
+    <main className="min-h-screen overflow-hidden bg-[#faf9f6] pt-[78px] text-[#202b40]">
 
       {/* NAVBAR */}
-      <header className="sticky top-0 z-50 border-b border-[#e9e7e1] bg-[#faf9f6]/95 backdrop-blur-xl">
+      <header className="fixed left-0 top-0 z-50 w-full border-b border-white/50 bg-[#faf9f6]/75 shadow-[0_4px_30px_rgba(35,61,101,0.06)] backdrop-blur-2xl transition-all duration-500">
         <div className="mx-auto flex h-[78px] max-w-[1380px] items-center justify-between px-5 md:px-10">
 
           <a href="#" className="flex items-center gap-3">
@@ -242,11 +241,11 @@ export default function Home() {
           </a>
 
           <nav className="hidden items-center gap-8 md:flex">
-            <a href="#" className="text-sm font-bold text-[#233d65]">الرئيسية</a>
-            <a href="#lessons" className="text-sm text-gray-500 hover:text-[#c49b61]">الدروس</a>
-            <a href="#categories" className="text-sm text-gray-500 hover:text-[#c49b61]">التصنيفات</a>
-            <a href="#private-lessons" className="text-sm text-gray-500 hover:text-[#c49b61]">الدروس الخصوصية</a>
-            <a href="#about" className="text-sm text-gray-500 hover:text-[#c49b61]">عن الموقع</a>
+            <a href="#" className="text-sm text-gray-500 transition-colors duration-300 hover:text-[#c49b61]">الرئيسية</a>
+            <a href="#lessons" className="text-sm text-gray-500 transition-colors duration-300 hover:text-[#c49b61]">الدروس</a>
+            <a href="#categories" className="text-sm text-gray-500 transition-colors duration-300 hover:text-[#c49b61]">التصنيفات</a>
+            <a href="#private-lessons" className="text-sm text-gray-500 transition-colors duration-300 hover:text-[#c49b61]">الدروس الخصوصية</a>
+            <a href="#about" className="text-sm text-gray-500 transition-colors duration-300 hover:text-[#c49b61]">عن الموقع</a>
           </nav>
 
           <a
@@ -811,7 +810,7 @@ export default function Home() {
         className="flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-xl shadow-green-900/20 transition hover:scale-110"
       >
         <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.5 0 .15 5.35.15 11.93c0 2.1.55 4.15 1.59 5.96L.05 24l6.26-1.64a11.93 11.93 0 0 0 5.76 1.47h.01c6.58 0 11.93-5.35 11.93-11.93 0-3.19-1.24-6.19-3.49-8.42ZM12.08 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.72.98.99-3.63-.24-.37a9.87 9.87 0 0 1-1.51-5.26c0-5.46 4.44-9.9 9.9-9.9 2.65 0 5.14 1.03 7.01 2.9a9.85 9.85 0 0 1 2.89 7.01c0 5.46-4.44 9.9-9.91 9.9Z"/>
+          <path d="M20.52 3.48A11.86 11.86 0 0 0 12.08 0C5.5 0 .15 5.35.15 11.93c0 2.1.55 4.15 1.59 5.96L.05 24l6.26-1.64a11.93 11.93 0 0 0 5.76 1.47h.01c6.58 0 11.93-5.35 11.93-11.93 0-3.19-1.24-6.19-3.49-8.42ZM12.08 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.72.98.99-3.63-.24-.37a9.87 9.87 0 0 1-1.51-5.26c0-5.46 4.44-9.9 9.9-9.9 2.65 0 5.14 1.03 7.01 2.9a9.85 9.85 0 0 1 2.89 7.01c0 5.46-4.44 9.9-9.91 9.9Zm5.43-7.41c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.95 1.17-.18.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.67-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.62-.93-2.22-.25-.58-.5-.5-.68-.51h-.58c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.21 5.08 4.5.71.3 1.27.48 1.7.62.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.18-1.42-.08-.13-.28-.2-.58-.35Z"/>
         </svg>
         </a>
       </div>
