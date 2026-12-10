@@ -1,3 +1,4 @@
+
 import type { Metadata, Viewport } from "next";
 import { Cairo, Inter } from "next/font/google";
 import "./globals.css";
@@ -15,18 +16,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://your-domain.com"),
   title: {
     default: "Wafaa for English Language",
     template: "%s | Wafaa for English Language",
   },
+  description:
+    "Learn English easily with Wafaa. Grammar, vocabulary, reading and practical English lessons.",
   icons: {
-    icon: [
-      {
-        url: "/wafaa.png",
-        type: "image/png",
-      },
-    ],
+    icon: [{ url: "/wafaa.png", type: "image/png" }],
     shortcut: "/wafaa.png",
     apple: "/wafaa.png",
   },
