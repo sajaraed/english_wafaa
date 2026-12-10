@@ -16,12 +16,44 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://englishwafaa.vercel.app"),
+
   title: {
     default: "Wafaa for English Language",
-    template: "%s | Wafaa for English Language",
+    template: "%s | Wafaa English",
   },
+
   description:
     "Learn English easily with Wafaa. Grammar, vocabulary, reading and practical English lessons.",
+
+  applicationName: "Wafaa English",
+
+  openGraph: {
+    title: "Wafaa for English Language | Learn English Easily",
+    description:
+      "تعلم الإنجليزية بسهولة مع Wafaa من خلال دروس مبسطة في القواعد والمفردات والقراءة.",
+    url: "https://englishwafaa.vercel.app/",
+    siteName: "Wafaa English",
+    locale: "ar",
+    type: "website",
+    images: [
+      {
+        url: "/wafaa.png",
+        width: 1200,
+        height: 630,
+        alt: "Wafaa for English Language",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Wafaa for English Language",
+    description:
+      "Learn English easily with simple lessons in grammar, vocabulary and reading.",
+        images: ["/wafaa.png"],
+  },
+
   icons: {
     icon: [{ url: "/wafaa.png", type: "image/png" }],
     shortcut: "/wafaa.png",
